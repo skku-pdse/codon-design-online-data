@@ -46,13 +46,22 @@ Each workbook has a `README` sheet plus one sheet per target protein. Columns:
 | Column | Meaning |
 | --- | --- |
 | `Name` | `0: Initial Nucleotide Input` (reference), numbered CoDOn Pareto solutions, or `UDS: <tool>` |
-| `IC Fitness (Max)` | individual-codon-usage fitness |
-| `CC Fitness (Max)` | codon-context (codon-pair) fitness |
-| `Hidden Stop Codons (Max)` | out-of-frame stop codon score (Supplementary 2 only) |
-| `Codon Auto-Correlation (Target: 1)` | codon autocorrelation (Supplementary 2 only) |
-| `Total GC Content (...)` | GC fraction and its fitness against the target |
-| `Exclusion Bases (Constraint)` | restriction-site / motif exclusion constraint flag |
+| `IC Fitness (Max)` | how closely the individual codon usage matches the host's preferred codon usage |
+| `CC Fitness (Max)` | how closely adjacent codon pairs (codon context) match the host's preferred patterns |
+| `Hidden Stop Codons (Max)` | how free the sequence is of out-of-frame ("hidden") stop codons (Supplementary 2 only) |
+| `Codon Auto-Correlation (Target: 1)` | the tendency to reuse the same synonymous codon when an amino acid recurs; Target 1 means always reusing the same codon (Supplementary 2 only) |
+| `Total GC Content (...)` | the GC content of the sequence and how close it is to the target GC |
+| `Exclusion Bases (Constraint)` | constraint flag indicating excluded restriction sites / motifs |
 | `Output Sequence` | the optimized coding sequence |
+
+**How to read the metric columns.** Values in the `(Max)` and `(Target: …)` columns are
+*fitness scores*, not the raw measurements. A score of `0` means the sequence sits exactly
+at the target, and more negative values mean it is farther from the target. For example, a
+GC fitness of `0` means the target GC was met, and an Auto-Correlation fitness of `0` means
+the target (Target = 1, i.e. maximal reuse of the same synonymous codon) was met. Because GC
+content and Auto-Correlation penalise deviation in either direction equally, the fitness
+score alone does not indicate which way a sequence deviates — check the actual GC% or the
+sequence in the same row for the direction.
 
 `UDS` = **U**ser-**D**efined **S**equences, i.e. the reference codon-optimized outputs of
 ten existing tools (JCat, OPTIMIZER, ATGme, TISIGNER, Genewiz, GeneOptimizer, GenSmart,
@@ -72,6 +81,11 @@ Three provenance categories appear:
 - `reference input sequence (source: Eden et al., GenBank ...)` — the wild-type input.
 - `CoDOn-designed Pareto solution N` — sequences **newly generated in this study** by CoDOn.
 - `benchmark tool output (tool: ...; source: Eden et al.)` — outputs of the ten existing tools.
+
+Each file contains one reference input, ten benchmark-tool outputs (UDS), and the
+CoDOn-designed solutions. The number of CoDOn-designed solutions scales with the
+coding-sequence length — longer sequences yield more candidate solutions — so the longer
+α-amylase has more sequences than the shorter insulin.
 
 ---
 
