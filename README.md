@@ -66,9 +66,9 @@ the form:
 
 Three provenance categories appear:
 
-- `reference input sequence (source: Eden et al., GenBank ...)` — the wild-type input.
+- `reference input sequence (source: Demissie et al., GenBank ...)` — the wild-type input.
 - `CoDOn-designed Pareto solution N` — sequences **newly generated in this study** by CoDOn.
-- `benchmark tool output (tool: ...; source: Eden et al.)` — outputs of the ten existing tools.
+- `benchmark tool output (tool: ...; source: Demissie et al.)` — outputs of the ten existing tools.
 
 Each file contains one reference input, ten benchmark-tool outputs (UDS), and the
 CoDOn-designed solutions. The number of CoDOn-designed solutions scales with the
@@ -80,14 +80,16 @@ coding-sequence length — longer sequences yield more candidate solutions — s
 ## Data provenance and attribution
 
 - **Reference (wild-type) input sequences** and the **ten benchmark-tool outputs** were
-  obtained from the publicly available supplementary materials of:
+  obtained from the publicly available supplementary materials of our previous benchmarking
+  study:
 
-  > Eden et al. *Comparative analysis of codon optimization tools advancing toward a
-  > multi-criteria framework for synthetic gene design.* _(full citation in the manuscript)_
+  > Demissie EA, Park SY, Moon JH, Lee DY. Comparative Analysis of Codon Optimization Tools:
+  > Advancing toward a Multi-Criteria Framework for Synthetic Gene Design. J Microbiol
+  > Biotechnol. 2025;35. https://doi.org/10.4014/jmb.2411.11066
 
   Input GenBank accessions: human insulin **NM_001185098.2**, α-amylase **XM_013469492.1**.
-  These third-party sequences are reproduced here for benchmarking and reproducibility, with
-  attribution to the original authors.
+  These sequences are reproduced here for benchmarking and reproducibility, with attribution
+  to the original publication.
 
 - **All CoDOn-designed sequences** (the numbered Pareto solutions) were generated in this
   study using the CoDOn web application (https://codondesign.com).
@@ -99,8 +101,8 @@ coding-sequence length — longer sequences yield more candidate solutions — s
 The contents of this repository are released under the
 **Creative Commons Attribution 4.0 International (CC BY 4.0)** license — see [`LICENSE`](LICENSE).
 You are free to share and adapt the material for any purpose, provided you give appropriate
-credit. Third-party sequences (Eden et al.) remain subject to the terms of their original
-publication.
+credit. The reference and benchmark-tool sequences (Demissie et al.) remain subject to the
+terms of their original publication.
 
 > Note: this license covers **data only**. The CoDOn software/source code is maintained
 > separately and is not part of this repository.
