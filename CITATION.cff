@@ -3,10 +3,8 @@ message: "If you use this dataset, please cite both the dataset and the associat
 title: "CoDOn benchmarking datasets and codon-optimized sequences"
 type: dataset
 version: v1.0.0
-date-released: 2026-05-20
+date-released: 2026-05-22
 license: CC-BY-4.0
-doi: 10.5281/zenodo.XXXXXXX
-url: "https://doi.org/10.5281/zenodo.XXXXXXX"
 authors:
   - given-names: "Je Hun"
     family-names: Moon
@@ -17,7 +15,6 @@ authors:
   - given-names: "Dong-Yup"
     family-names: Lee
     affiliation: "School of Chemical Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
-    orcid: ""
 preferred-citation:
   type: article
   title: "Codon Design Online (CoDOn): a comprehensive web application of synthetic gene design with multi-criteria and multi-parameters for heterologous expression"
@@ -30,4 +27,3 @@ preferred-citation:
       family-names: Lee
   journal: "BMC Bioinformatics"
   year: 2026
-  notes: "DOI to be added upon publication"

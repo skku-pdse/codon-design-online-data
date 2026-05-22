@@ -4,23 +4,11 @@ This repository contains the datasets generated and analysed in the manuscript:
 
 > **Codon Design Online (CoDOn): a comprehensive web application of synthetic gene design with multi-criteria and multi-parameters for heterologous expression**
 > Je Hun Moon, Kok Siong Ang, Dong-Yup Lee\*
-> *BMC Bioinformatics* (under review). DOI: _to be added upon publication_
+> *BMC Bioinformatics* (under review)
 
 The CoDOn web application itself is freely accessible for non-commercial research at
 **https://codondesign.com**. This repository archives **only the data** underlying the
 figures and benchmarking analysis; it does not contain the CoDOn source code.
-
----
-
-## How to cite this dataset
-
-> Moon JH, Ang KS, Lee D-Y. CoDOn benchmarking datasets and codon-optimized sequences.
-> Version v1.0.0. Zenodo. 2026. https://doi.org/10.5281/zenodo.XXXXXXX
->
-> Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.YYYYYYY
-
-_(Replace `XXXXXXX`/`YYYYYYY` with the version DOI and concept DOI assigned by Zenodo
-after the first release.)_
 
 ---
 
